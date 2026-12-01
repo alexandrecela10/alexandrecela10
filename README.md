@@ -8,9 +8,9 @@ Private capital is money invested in companies and loans that don't trade on a s
 
 **For LPs and GPs: see which of your companies lenders are marking down, in minutes, from a spreadsheet or Claude, with the SEC filing behind every number and a person settling anything unclear.**
 
-[![One formula, =RECONCILE(A2:A6), fills in what lenders show for five companies: flagged, not flagged or worth a look, with unclear matches waiting for the analyst](assets/lender-watch-reconcile.jpg)](https://alexandrecela10.github.io/projects/lender-watch/#watch)
+[![Claude reads a fund from a portfolio tracker, asks Lender Watch what changed since last quarter, and records the analyst's verdict, every value linked to its SEC filing](assets/lender-watch-claude.jpg)](https://alexandrecela10.github.io/projects/lender-watch/#watch)
 
-[Watch 59 seconds](https://alexandrecela10.github.io/projects/lender-watch/#watch) · [Demo](https://lender-watch.streamlit.app) · [Case study](https://alexandrecela10.github.io/projects/lender-watch/) · [Code](https://github.com/alexandrecela10/lender-watch)
+[Watch Claude use it, 41 seconds](https://alexandrecela10.github.io/projects/lender-watch/#watch) · [Demo](https://lender-watch.streamlit.app) · [Case study](https://alexandrecela10.github.io/projects/lender-watch/) · [Code](https://github.com/alexandrecela10/lender-watch)
 
 It shows how I approach AI adoption in private equity. Tools and connectors fit into the work people already do, and give answers they can check. Underneath sits organised data: one identity per company, and a source for every value. No investor has tested it yet.
 
